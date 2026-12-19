@@ -1,6 +1,5 @@
 {
   "sent_ids": [
-    "c8c49c241b58f42a",
     "96522ebe0e078f2d",
     "ac0c5b1b370b812c",
     "3d2ea81a81519835",
@@ -499,12 +498,12 @@
     "7fcd2f8b3c69d440",
     "44cf64d309731f1c",
     "cf32afeb2e28e194",
-    "3c290257e6d639d1"
+    "3c290257e6d639d1",
+    "ce4e3186a99c7fbe"
   ],
-  "last_run": "2026-12-19T17:30:15.374632+00:00",
+  "last_run": "2026-12-19T20:28:37.014968+00:00",
   "last_update_id": 484266911,
   "sent_links": [
-    "1c8c91c26561ac10",
     "dcca9ea1f3e56969",
     "8cd32064b3523fd3",
     "6a1a46fdb195a4db",
@@ -703,7 +702,8 @@
     "2e5c04ed9ce65bad",
     "a8ccb4659c853d85",
     "cae89d6018c8af97",
-    "709cda3aa7588889"
+    "709cda3aa7588889",
+    "ea9a7cd2d1eabc50"
   ],
   "last_error": false
 }
